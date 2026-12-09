@@ -29,7 +29,7 @@ return [
         ],
         [
           ['id' => 'veggie', 'name' => 'Veggie', 'price' => 20800, 'flags' => ['vegetariano']],
-          ['id' => 'patagonica', 'name' => 'Patagonica', 'price' => 18700, 'flags' => ['picante', 'recomendada']],
+          ['id' => 'patagonica', 'name' => 'Patagonica', 'price' => 18700, 'flags' => ['recomendada']],
           ['id' => 'eggstacy', 'name' => 'Eggstacy', 'price' => 20800, 'flags' => ['vegetariano']],
           ['id' => 'napolitana', 'name' => 'Napolitana', 'price' => 15800, 'flags' => ['vegetariano']],
           ['id' => 'oriental', 'name' => 'Oriental', 'price' => 18500, 'flags' => ['vegetariano']],
